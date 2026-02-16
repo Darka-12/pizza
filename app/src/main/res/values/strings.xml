@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">pizza</string>
+    <string name="Hawaiana">Pizza con queso y piña</string>
+    <string name="Pepperoni">Pizza con queso y Pepperoni</string>
+    <string name="Cuentro_Estaciones">Pizza con champiñones, Pepperono, piña y queso</string>
+    <string name="Margarita">Piza con queso, albahaca y tomate</string>
+    <string name="Queso">Pizza con doble queso</string>
+    <string name="Mexicana">Pizza con queso, carne, rajas, aceituna, pimientos y cebolla</string>
+    <string name="Combinazione">Pizza con queso, longaniza, chorizo, champiñones, pimiento y cebolla</string>
+</resources>
